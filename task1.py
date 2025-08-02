@@ -4,5 +4,6 @@ if(a%2==0):
 else:
     print(f"{a} is an odd number")
 
-#print("Division:",Division)
+
+
 
